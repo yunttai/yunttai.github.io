@@ -1,5 +1,32 @@
 (() => {
   const select = (s) => document.querySelector(s);
+  const birthdate = select('.identity time');
+  if (birthdate) {
+    const [year, month, day] = birthdate.dateTime.split('-').map(Number);
+    const age = select('#age');
+    let midnightTimer;
+
+    function updateAge() {
+      const now = new Date(Date.now() + 9 * 60 * 60 * 1000); // KST (UTC+9)
+      const currentYear = now.getUTCFullYear();
+      const birthday = Date.UTC(currentYear, month - 1, day);
+      const years = currentYear - year - (now.getTime() < birthday ? 1 : 0);
+      age.textContent = `(만 ${years}세)`;
+
+      const midnight = Date.UTC(currentYear, now.getUTCMonth(), now.getUTCDate() + 1);
+      clearTimeout(midnightTimer);
+      midnightTimer = setTimeout(updateAge, midnight - now.getTime());
+    }
+
+    updateAge();
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) updateAge();
+    });
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) updateAge();
+    });
+  }
+
   const filters = [...document.querySelectorAll('[data-field]')];
   const query = select('#query');
   const normalized = (s) => s.normalize('NFKC').toLowerCase().replace(/[\s._·–-]+/g, '');

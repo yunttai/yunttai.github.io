@@ -51,6 +51,9 @@ h3{font-size:clamp(1.24rem,1.57vw,1.7rem);font-weight:620;letter-spacing:-.035em
 .ts-dispatch>*{min-width:0}
 .lead{position:relative;z-index:1;pointer-events:none}
 .lead>*{pointer-events:auto;width:fit-content}
+.identity{margin-bottom:clamp(16px,1.5vw,24px);color:var(--muted);font-size:clamp(1rem,1.32vw,1.35rem);font-weight:500;line-height:1.4}
+.identity strong{color:var(--ink);font-size:1.2em;font-weight:700;letter-spacing:-.035em}
+.identity .accent{margin-inline:.35em;font-weight:600}
 h1{font:620 min(5.9vw,5.8rem)/1.01 Geist,sans-serif;letter-spacing:-.053em;margin-left:-.052em}
 h1>span{display:block;white-space:nowrap}
 .intro{margin-top:clamp(24px,2vw,34px);font-size:clamp(1.05rem,1.35vw,1.365rem);line-height:1.65;letter-spacing:-.026em;color:#4c4e4c;font-weight:470;max-width:94%;text-wrap:pretty}
