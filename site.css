@@ -54,6 +54,8 @@ h3{font-size:clamp(1.24rem,1.57vw,1.7rem);font-weight:620;letter-spacing:-.035em
 .identity{margin-bottom:clamp(16px,1.5vw,24px);color:var(--muted);font-size:clamp(1rem,1.32vw,1.35rem);font-weight:500;line-height:1.4}
 .identity strong{color:var(--ink);font-size:1.2em;font-weight:700;letter-spacing:-.035em}
 .identity .accent{margin-inline:.35em;font-weight:600}
+.identity a{display:inline-block;padding-block:.5em;margin-block:-.5em;color:var(--ink);font-weight:550;white-space:nowrap}
+.identity a:hover{color:var(--deep);text-decoration:underline;text-underline-offset:.18em}
 h1{font:620 min(5.9vw,5.8rem)/1.01 Geist,sans-serif;letter-spacing:-.053em;margin-left:-.052em}
 h1>span{display:block;white-space:nowrap}
 .intro{margin-top:clamp(24px,2vw,34px);font-size:clamp(1rem,1.32vw,1.25rem);line-height:1.65;letter-spacing:-.026em;color:#4c4e4c;font-weight:470;text-wrap:balance}
@@ -352,6 +354,10 @@ footer a,footer span{font-size:.95rem}
   .skills-table dd,.education h3{font-size:1.05rem}
   .skills-table div{gap:1rem}
   .ts-dispatch{padding-top:3.35rem}
+}
+@media (max-width:420px){
+  .identity{font-size:clamp(.8125rem,4vw,1rem)}
+  .identity .accent{margin-inline:.1em}
 }
 @media (max-width:370px){
   .feature:not(:first-child) .feature-meta{align-items:flex-start;flex-direction:column}
