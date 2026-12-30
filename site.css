@@ -138,8 +138,6 @@ h1>span{display:block;white-space:nowrap}
 .summary small{color:#636460;display:flex;font-weight:445;align-items:baseline;flex-wrap:wrap;gap:3px 1.5em;font-size:clamp(.86rem,1vw,.96rem);margin-top:.36rem;letter-spacing:-.01em}
 .summary small>span:first-child{text-wrap:balance}
 .summary small>span:last-child{font-variant-numeric:tabular-nums}
-.date-note{color:var(--muted);font-size:clamp(.865rem,.98vw,.94rem);line-height:1.7;margin-top:1.15rem;text-wrap:pretty}
-#empty:not([hidden])+.date-note{display:none}
 .destination{display:inline-flex;align-items:center;gap:.85rem}
 .destination .icon{width:20px;height:20px;color:var(--ink);transition:transform .2s}
 .project-rows a:hover .destination .icon{transform:translate(2px,-2px);color:var(--deep)}
