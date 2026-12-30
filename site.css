@@ -56,7 +56,7 @@ h3{font-size:clamp(1.24rem,1.57vw,1.7rem);font-weight:620;letter-spacing:-.035em
 .identity .accent{margin-inline:.35em;font-weight:600}
 h1{font:620 min(5.9vw,5.8rem)/1.01 Geist,sans-serif;letter-spacing:-.053em;margin-left:-.052em}
 h1>span{display:block;white-space:nowrap}
-.intro{margin-top:clamp(24px,2vw,34px);font-size:clamp(1.05rem,1.35vw,1.365rem);line-height:1.65;letter-spacing:-.026em;color:#4c4e4c;font-weight:470;max-width:94%;text-wrap:pretty}
+.intro{margin-top:clamp(24px,2vw,34px);font-size:clamp(1rem,1.32vw,1.25rem);line-height:1.65;letter-spacing:-.026em;color:#4c4e4c;font-weight:470;text-wrap:balance}
 .actions{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(1.2rem,2.25vw,2.6rem);margin-top:clamp(28px,2.6vw,46px);max-width:100%}
 .ts-button{display:inline-flex;align-items:center;justify-content:center;gap:1.24rem;background:var(--ink);border-radius:2.1rem;color:white;font-size:1rem;font-weight:560;letter-spacing:-.02em;min-height:54px;padding-inline:1.5rem;transition:background .2s,transform .2s}
 .ts-button .icon,.jump .icon{transition:transform .2s}
@@ -230,13 +230,16 @@ footer a,footer span{font-size:.95rem}
   .artwork{aspect-ratio:1.175}
   .selected{padding-top:clamp(32px,2.6vw,52px)}
 }
+@media screen and (min-width:1024px) and (max-width:1199px){
+  .lead .intro{width:max-content;max-width:107%;font-size:clamp(.9375rem,1.35vw,1rem)}
+}
 @media (max-width:1050px){
   :root{--edge:5vw}
   .menu{gap:2.2vw;font-size:.975rem}
   .menu .contact{padding-inline:15px}
   .ts-dispatch{min-height:455px}
   h1{font-size:6.05vw}
-  .intro{font-size:1.07rem;max-width:min(94%,25.4em);text-wrap:balance}
+  .intro{font-size:1.07rem}
   .reg{width:10px;height:10px}
   .artwork{aspect-ratio:1/1}
   .poster{aspect-ratio:1.5;min-height:0}
@@ -278,7 +281,7 @@ footer a,footer span{font-size:.95rem}
   .ts-dispatch{display:flex;flex-direction:column;align-items:flex-start;gap:2.7rem;min-height:0;padding-block:3.8rem 2.8rem}
   .lead{width:100%}
   h1{font-size:min(10.4vw,4.5rem);line-height:1.03;letter-spacing:-.053em}
-  .intro{font-size:clamp(1rem,3.4vw,1.15rem);line-height:1.62;margin-top:1.25rem;max-width:100%;text-wrap:pretty}
+  .intro{font-size:clamp(1rem,3.4vw,1.125rem);line-height:1.62;margin-top:1.25rem}
   .actions{margin-top:1.65rem;gap:clamp(12px,5vw,34px)}
   .ts-button{min-height:48px;gap:1rem;padding-inline:1.25rem;font-size:.96rem}
   .networks{gap:1px}
